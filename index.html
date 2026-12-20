@@ -1,0 +1,378 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>For Kushi 💗</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Poppins:wght@400;500;600&family=Noto+Sans+Kannada:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Poppins,sans-serif;
+ color:#85536c;
+ background:#fff3f8;
+ text-align:center;
+}
+.hero{
+ min-height:100vh;
+ display:flex;
+ flex-direction:column;
+ align-items:center;
+ justify-content:center;
+ padding:25px;
+ background:linear-gradient(145deg,#ffe1ee,#fff5fa,#f8d9eb);
+}
+h1,h2{
+ font-family:'Playfair Display',serif;
+ color:#c56e98;
+}
+h1{font-size:clamp(43px,10vw,76px);margin:15px}
+h2{font-size:34px}
+p{line-height:1.9}
+.pill{
+ background:white;
+ padding:10px 20px;
+ border-radius:30px;
+ font-size:12px;
+ letter-spacing:2px;
+}
+button{
+ border:0;
+ border-radius:35px;
+ background:#cf82a5;
+ color:white;
+ padding:14px 25px;
+ font-size:15px;
+ font-family:inherit;
+ cursor:pointer;
+ box-shadow:0 6px 20px #c77c9d44;
+}
+button:hover{transform:translateY(-2px)}
+.music{
+ position:fixed;
+ right:15px;
+ top:15px;
+ z-index:10;
+ background:white;
+ color:#b96991;
+}
+section{padding:65px 20px}
+.card{
+ background:white;
+ max-width:650px;
+ margin:25px auto;
+ padding:30px 23px;
+ border-radius:25px;
+ box-shadow:0 10px 35px #bd78941b;
+}
+.kannada{font-family:'Noto Sans Kannada',sans-serif}
+.envelope{
+ width:210px;
+ height:140px;
+ margin:40px auto;
+ background:#e9a8c3;
+ border-radius:12px;
+ position:relative;
+ cursor:pointer;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ font-size:55px;
+ box-shadow:0 10px 25px #b76c8c33;
+}
+.envelope:after{
+ content:"";
+ position:absolute;
+ top:0;
+ left:0;
+ border-left:105px solid transparent;
+ border-right:105px solid transparent;
+ border-top:75px solid #d888a9;
+}
+.letter{
+ display:none;
+ text-align:left;
+ animation:openLetter 1s ease;
+}
+@keyframes openLetter{
+ from{opacity:0;transform:translateY(20px)}
+ to{opacity:1;transform:translateY(0)}
+}
+.gallery{
+ display:grid;
+ grid-template-columns:repeat(2,minmax(0,1fr));
+ gap:12px;
+ max-width:600px;
+ margin:25px auto;
+}
+.gallery img{
+ width:100%;
+ height:210px;
+ object-fit:cover;
+ border-radius:18px;
+}
+.upload{
+ display:block;
+ margin:20px auto;
+ max-width:250px;
+ font-size:13px;
+}
+.heart{
+ position:fixed;
+ bottom:-30px;
+ animation:rise 6s linear forwards;
+ pointer-events:none;
+ z-index:20;
+}
+@keyframes rise{
+ to{transform:translateY(-110vh) rotate(360deg);opacity:0}
+}
+footer{
+ padding:35px;
+ background:#ffe7f1;
+ color:#b36d8e;
+}
+</style>
+</head>
+
+<body>
+
+<button class="music" onclick="toggleMusic()" id="musicBtn">
+🎵 Play music
+</button>
+
+<div class="hero">
+ <div class="pill">A LITTLE SURPRISE FOR SOMEONE SPECIAL</div>
+ <div style="font-size:65px;margin-top:25px">🎀</div>
+
+ <h1>Happy Birthday,<br>Kushi! 💗</h1>
+
+ <p>
+ Today is all about you.<br>
+ May your world always be full of love,
+ laughter and beautiful moments.
+ </p>
+
+ <button onclick="document.getElementById('surprise').scrollIntoView({behavior:'smooth'})">
+ Open your surprise 💌
+ </button>
+
+ <div style="font-size:65px;margin-top:30px">🎂</div>
+</div>
+
+<section id="surprise">
+ <h2>A little letter for you 💌</h2>
+ <p>Something I've wanted to tell you...</p>
+
+ <div class="envelope" onclick="openLetter()" id="envelope">
+ 💌
+ </div>
+ <p id="hint">Tap the envelope to open your letter ♡</p>
+
+ <div class="card letter" id="letter">
+
+ <h2 style="text-align:center">Dear Kushi ❤️</h2>
+
+ <p>
+ Happy Birthday! 🎂🎀
+ </p>
+
+ <p>
+ Some people remain special, no matter how much time
+ passes or how far life takes us.
+ </p>
+
+ <p>
+ It's been almost 2 years since we really spoke,
+ but honestly, I still miss those conversations with you.
+ Sometimes I wish we could go back to those little talks
+ and start talking again. I'm still waiting for that day
+ when we get to speak like old times. ❤️
+ </p>
+
+ <p class="kannada">
+ ಎರಡು ವರ್ಷಗಳೇ ಕಳೆದರೂ, ನಿನ್ನ ಜೊತೆ ಮಾತನಾಡಿದ ನೆನಪುಗಳು
+ ಇಂದಿಗೂ ಮನಸ್ಸಿನಲ್ಲಿ ಹಾಗೆಯೇ ಇವೆ.
+ ಮತ್ತೆ ನಿನ್ನ ಜೊತೆ ಮಾತನಾಡುವ ಆ ದಿನಕ್ಕಾಗಿ ಕಾಯುತ್ತಿದ್ದೇನೆ. ❤️
+ </p>
+
+ <p>
+ On your special day, I wish you nothing but endless
+ happiness. May your life be filled with beautiful moments,
+ lovely surprises, success and unlimited reasons to smile.
+ </p>
+
+ <p class="kannada">
+ ನಿನ್ನ ಜೀವನ ಯಾವಾಗಲೂ ಸಂತೋಷದಿಂದ ತುಂಬಿರಲಿ.
+ ದುಃಖಕ್ಕೆ ನಿನ್ನ ಜೀವನದಲ್ಲಿ ಜಾಗವೇ ಇರದಿರಲಿ.
+ ನಿನ್ನ ಪ್ರತಿಯೊಂದು ಕನಸೂ ನನಸಾಗಲಿ. 🌸
+ </p>
+
+ <p>
+ No matter how much time passes, I genuinely wish
+ to see you happy, smiling and achieving everything
+ you dream of.
+ </p>
+
+ <p>
+ Maybe we haven't spoken in a long time, but that
+ doesn't mean I stopped wishing good things for you.
+ </p>
+
+ <p class="kannada">
+ ಒಂದೇ ಒಂದು ಆಸೆ... ನೀನು ಯಾವಾಗಲೂ ಖುಷಿಯಾಗಿರಬೇಕು. 🥹💗
+ </p>
+
+ <p>
+ Happy Birthday once again, Kushi!
+ Keep smiling, keep shining and stay the wonderful
+ person you are.
+ </p>
+
+ <p style="text-align:center;margin-top:30px">
+ <b>With lots of wishes and a little bit of missing you... ❤️</b>
+ </p>
+
+ <h3 style="text-align:center;color:#c56e98">
+ — Someone who still remembers you. 🎀
+ </h3>
+
+ </div>
+</section>
+
+<section>
+ <h2>Little memories 📸</h2>
+ <p>Make this little corner yours.</p>
+
+ <label class="upload">
+ Add Kushi's photos:
+ <input type="file" id="photos" accept="image/*" multiple>
+ </label>
+
+ <div class="gallery" id="gallery">
+ <div>🌷</div>
+ <div>🦋</div>
+ </div>
+</section>
+
+<section style="background:#ffe5ef">
+ <h2>One last wish 💗</h2>
+ <div style="font-size:65px">🌸✨🌸</div>
+ <p>
+ Kushi, may every tomorrow be kinder than yesterday.
+ May your smile never fade, your dreams come true,
+ and your life always have more happiness than you
+ could ever imagine.
+ </p>
+ <h2>Stay happy, always! ❤️</h2>
+ <button onclick="celebrate()">Send you lots of happiness 🎉</button>
+</section>
+
+<footer>
+ Made with lots of love ♡<br>
+ A little world created just for Kushi 🎀
+</footer>
+
+<script>
+function openLetter(){
+ document.getElementById('letter').style.display='block';
+ document.getElementById('envelope').style.display='none';
+ document.getElementById('hint').style.display='none';
+ document.getElementById('letter').scrollIntoView({
+  behavior:'smooth',block:'start'
+ });
+ celebrate();
+}
+
+function heart(){
+ const h=document.createElement('div');
+ h.className='heart';
+ h.textContent=['💗','💕','♡','🌸','✨'][Math.floor(Math.random()*5)];
+ h.style.left=Math.random()*100+'vw';
+ h.style.fontSize=(16+Math.random()*20)+'px';
+ document.body.appendChild(h);
+ setTimeout(()=>h.remove(),6000);
+}
+
+setInterval(heart,800);
+
+function celebrate(){
+ for(let i=0;i<35;i++){
+  setTimeout(heart,i*90);
+ }
+}
+
+// Photo gallery preview
+document.getElementById('photos').addEventListener('change',function(e){
+ const gallery=document.getElementById('gallery');
+ gallery.innerHTML='';
+ [...e.target.files].forEach(file=>{
+  if(!file.type.startsWith('image/'))return;
+  const img=document.createElement('img');
+  img.src=URL.createObjectURL(file);
+  img.alt='Birthday memory';
+  gallery.appendChild(img);
+ });
+});
+
+// Original synthesized melody
+let audio;
+let timer;
+let playing=false;
+let index=0;
+
+const notes=[
+ 523.25,659.25,783.99,659.25,
+ 587.33,659.25,523.25,392,
+ 440,523.25,659.25,523.25,
+ 392,440,523.25,392
+];
+
+function note(freq){
+ const osc=audio.createOscillator();
+ const gain=audio.createGain();
+
+ osc.type='sine';
+ osc.frequency.value=freq;
+
+ gain.gain.setValueAtTime(.0001,audio.currentTime);
+ gain.gain.exponentialRampToValueAtTime(.055,audio.currentTime+.08);
+ gain.gain.exponentialRampToValueAtTime(.0001,audio.currentTime+.8);
+
+ osc.connect(gain);
+ gain.connect(audio.destination);
+ osc.start();
+ osc.stop(audio.currentTime+.85);
+}
+
+async function toggleMusic(){
+ if(!audio){
+  audio=new(window.AudioContext||window.webkitAudioContext)();
+ }
+ if(audio.state==='suspended')await audio.resume();
+
+ const btn=document.getElementById('musicBtn');
+
+ if(playing){
+  clearInterval(timer);
+  playing=false;
+  btn.textContent='🎵 Play music';
+ }else{
+  playing=true;
+  btn.textContent='🎶 Music playing';
+  note(notes[index]);
+  index=(index+1)%notes.length;
+
+  timer=setInterval(()=>{
+   note(notes[index]);
+   index=(index+1)%notes.length;
+  },650);
+ }
+}
+</script>
+</body>
+</html>
